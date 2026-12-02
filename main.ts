@@ -17,7 +17,9 @@ if (line.includes("\n") || line.includes("\r")) {
 // The pitch sells sunscreen to a vampire with the vampire and the sunscreen
 // both named outright (judge criterion 1 is a veto). Its angle is emotional
 // stakes — a father who would buy anything to walk his daughter down the
-// aisle — not a pun about the product.
+// aisle — not a pun about the product: the purchase motive is a
+// once-in-a-lifetime moment, so by the end of the line the vampire is
+// already reaching for his wallet.
 const REQUIRED = ["vampire", "SPF 100", "wedding", "aisle"];
 for (const part of REQUIRED) {
   if (!line.includes(part)) {
